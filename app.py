@@ -4,7 +4,7 @@ from sklearn.model_selection import train_test_split
 from sklearn.linear_model import LinearRegression
 
 # Load dataset
-df = pd.read_csv(r"C:\Users\SREENANDA\Downloads\house_prices.csv")
+df = pd.read_csv(r"house_prices.csv")
 
 
 # Select relevant columns
